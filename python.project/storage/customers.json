@@ -1,0 +1,227 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Rahul Sharma",
+    "phone": "9876543210",
+    "address": "Banjara Hills, Hyderabad",
+    "email": "rahul.sharma@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Priya Patel",
+    "phone": "9823456781",
+    "address": "Jubilee Hills, Hyderabad",
+    "email": "priya.patel@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C003",
+    "name": "Amit Verma",
+    "phone": "9845123456",
+    "address": "Madhapur, Hyderabad",
+    "email": "amit.verma@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C004",
+    "name": "Sneha Reddy",
+    "phone": "9988776655",
+    "address": "Gachibowli, Hyderabad",
+    "email": "sneha.reddy@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C005",
+    "name": "Rajesh Kumar",
+    "phone": "9712345678",
+    "address": "Kondapur, Hyderabad",
+    "email": "rajesh.kumar@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C006",
+    "name": "Ananya Iyer",
+    "phone": "9890123456",
+    "address": "Hitec City, Hyderabad",
+    "email": "ananya.iyer@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C007",
+    "name": "Vikram Malhotra",
+    "phone": "9765432109",
+    "address": "Somajiguda, Hyderabad",
+    "email": "vikram.malhotra@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C008",
+    "name": "Pooja Gupta",
+    "phone": "9833445566",
+    "address": "Begumpet, Hyderabad",
+    "email": "pooja.gupta@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C009",
+    "name": "Rohan Nair",
+    "phone": "9944556677",
+    "address": "Kukatpally, Hyderabad",
+    "email": "rohan.nair@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C010",
+    "name": "Neha Singh",
+    "phone": "9811223344",
+    "address": "Secunderabad",
+    "email": "neha.singh@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C011",
+    "name": "Aditya Joshi",
+    "phone": "9922334455",
+    "address": "Ameerpet, Hyderabad",
+    "email": "aditya.joshi@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C012",
+    "name": "Kavita Rao",
+    "phone": "9877889900",
+    "address": "Dilsukhnagar, Hyderabad",
+    "email": "kavita.rao@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C013",
+    "name": "Suresh Menon",
+    "phone": "9744332211",
+    "address": "Tarnaka, Secunderabad",
+    "email": "suresh.menon@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C014",
+    "name": "Deepa Sen",
+    "phone": "9866554433",
+    "address": "Manikonda, Hyderabad",
+    "email": "deepa.sen@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C015",
+    "name": "Karthik Venkatesh",
+    "phone": "9955443322",
+    "address": "Miyapur, Hyderabad",
+    "email": "karthik.venkatesh@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C016",
+    "name": "Meera Mukherjee",
+    "phone": "9812345670",
+    "address": "Nallagandla, Hyderabad",
+    "email": "meera.mukherjee@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C017",
+    "name": "Sandeep Bansal",
+    "phone": "9723456789",
+    "address": "Sainikpuri, Secunderabad",
+    "email": "sandeep.bansal@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C018",
+    "name": "Ritu Aggarwal",
+    "phone": "9834567890",
+    "address": "Balanagar, Hyderabad",
+    "email": "ritu.aggarwal@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C019",
+    "name": "Gaurav Kapoor",
+    "phone": "9945678901",
+    "address": "Mehdipatnam, Hyderabad",
+    "email": "gaurav.kapoor@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C020",
+    "name": "Shweta Deshmukh",
+    "phone": "9756789012",
+    "address": "Himayatnagar, Hyderabad",
+    "email": "shweta.deshmukh@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C021",
+    "name": "Arjun Mehta",
+    "phone": "9867890123",
+    "address": "Attapur, Hyderabad",
+    "email": "arjun.mehta@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C022",
+    "name": "Divya Choudhary",
+    "phone": "9978901234",
+    "address": "Abids, Hyderabad",
+    "email": "divya.choudhary@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C023",
+    "name": "Naveen Pillai",
+    "phone": "9789012345",
+    "address": "Kacheguda, Hyderabad",
+    "email": "naveen.pillai@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C024",
+    "name": "Tanvi Saxena",
+    "phone": "9890123457",
+    "address": "Tolichowki, Hyderabad",
+    "email": "tanvi.saxena@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "customer_id": "C025",
+    "name": "Manish Tiwari",
+    "phone": "9901234568",
+    "address": "Chandanagar, Hyderabad",
+    "email": "manish.tiwari@gmail.com",
+    "total_orders": 2,
+    "created_at": "2026-11-01 10:00:00"
+  }
+]

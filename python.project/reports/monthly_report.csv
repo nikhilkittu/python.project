@@ -1,0 +1,48 @@
+order_id,customer_id,customer_name,customer_phone,cake_type,flavour,weight_kg,quantity,cake_message,price_per_kg,extra_charges,total_amount,advance_paid,pending_amount,payment_status,order_date,pickup_date,pickup_time,order_status,special_notes
+B002,C002,Priya Patel,9823456781,Cupcake Set,Choco Fudge,3.0,1,Best Wishes on Your Promotion,650.0,100.0,2050.0,2050.0,0.0,Paid,2026-11-01,2026-11-03,16:00,Completed,
+B003,C003,Amit Verma,9845123456,Tea Cake,Coffee Hazelnut,1.5,1,Happy Birthday Little Princess,750.0,150.0,1275.0,1275.0,0.0,Paid,2026-11-02,2026-11-04,17:00,Completed,
+B004,C004,Sneha Reddy,9988776655,Wedding Cake,Red Velvet,1.0,1,Congratulations on Graduation,700.0,200.0,900.0,900.0,0.0,Paid,2026-11-03,2026-11-05,18:00,Completed,Eggless preparation requested
+B005,C005,Rajesh Kumar,9712345678,Designer Fondant Cake,Vanilla Bean,0.5,1,Sweetest Anniversary Ever,500.0,250.0,500.0,500.0,0.0,Paid,2026-11-04,2026-11-06,19:00,Completed,Less sugar requested
+B006,C006,Ananya Iyer,9890123456,Cupcake Set,Choco Fudge,2.0,1,Happy 1st Birthday Aarav,650.0,0.0,1300.0,1300.0,0.0,Paid,2026-11-05,2026-11-07,14:00,Completed,
+B007,C007,Vikram Malhotra,9765432109,Tea Cake,Coffee Hazelnut,1.5,1,Cheers to 50 Years,750.0,0.0,1125.0,1125.0,0.0,Paid,2026-11-06,2026-11-08,15:00,Completed,
+B008,C008,Pooja Gupta,9833445566,Wedding Cake,Red Velvet,1.0,1,Warmest Congratulations,700.0,100.0,800.0,800.0,0.0,Paid,2026-11-07,2026-11-09,16:00,Completed,Eggless preparation requested
+B009,C009,Rohan Nair,9944556677,Designer Fondant Cake,Vanilla Bean,2.5,1,Welcome Home!,500.0,150.0,1400.0,1400.0,0.0,Paid,2026-11-08,2026-11-10,17:00,Completed,
+B010,C010,Neha Singh,9811223344,Cupcake Set,Choco Fudge,1.0,1,Best Boss Ever,650.0,200.0,850.0,850.0,0.0,Paid,2026-11-09,2026-11-11,18:00,Completed,Less sugar requested
+B011,C011,Aditya Joshi,9922334455,Tea Cake,Coffee Hazelnut,2.0,1,,750.0,250.0,1750.0,1750.0,0.0,Paid,2026-11-10,2026-11-12,19:00,Completed,
+B012,C012,Kavita Rao,9877889900,Wedding Cake,Red Velvet,3.0,2,Happy 25th Birthday!,700.0,0.0,4200.0,4200.0,0.0,Paid,2026-11-11,2026-11-13,14:00,Completed,Eggless preparation requested
+B013,C013,Suresh Menon,9744332211,Designer Fondant Cake,Vanilla Bean,1.5,1,Happy Anniversary Mom & Dad,500.0,0.0,750.0,750.0,0.0,Paid,2026-11-12,2026-11-14,15:00,Completed,
+B014,C014,Deepa Sen,9866554433,Cupcake Set,Choco Fudge,1.0,1,Best Wishes on Your Promotion,650.0,100.0,750.0,750.0,0.0,Paid,2026-11-13,2026-11-15,16:00,Completed,
+B015,C015,Karthik Venkatesh,9955443322,Tea Cake,Coffee Hazelnut,0.5,1,Happy Birthday Little Princess,750.0,150.0,525.0,525.0,0.0,Paid,2026-11-14,2026-11-16,17:00,Completed,Less sugar requested
+B016,C016,Meera Mukherjee,9812345670,Wedding Cake,Red Velvet,2.0,1,Congratulations on Graduation,700.0,200.0,1600.0,1600.0,0.0,Paid,2026-11-15,2026-11-17,18:00,Completed,Eggless preparation requested
+B017,C017,Sandeep Bansal,9723456789,Designer Fondant Cake,Vanilla Bean,1.5,1,Sweetest Anniversary Ever,500.0,250.0,1000.0,1000.0,0.0,Paid,2026-11-16,2026-11-18,19:00,Completed,
+B018,C018,Ritu Aggarwal,9834567890,Cupcake Set,Choco Fudge,1.0,1,Happy 1st Birthday Aarav,650.0,0.0,650.0,650.0,0.0,Paid,2026-11-17,2026-11-19,14:00,Completed,
+B019,C019,Gaurav Kapoor,9945678901,Tea Cake,Coffee Hazelnut,2.5,1,Cheers to 50 Years,750.0,0.0,1875.0,1875.0,0.0,Paid,2026-11-18,2026-11-20,15:00,Completed,
+B022,C022,Divya Choudhary,9978901234,Cupcake Set,Choco Fudge,3.0,1,Best Boss Ever,650.0,200.0,2150.0,2150.0,0.0,Paid,2026-11-01,2026-11-03,18:00,Completed,
+B023,C023,Naveen Pillai,9789012345,Tea Cake,Coffee Hazelnut,1.5,1,,750.0,250.0,1375.0,1375.0,0.0,Paid,2026-11-02,2026-11-04,19:00,Completed,
+B024,C024,Tanvi Saxena,9890123457,Wedding Cake,Red Velvet,1.0,2,Happy 25th Birthday!,700.0,0.0,1400.0,1400.0,0.0,Paid,2026-11-03,2026-11-05,14:00,Completed,Eggless preparation requested
+B025,C025,Manish Tiwari,9901234568,Designer Fondant Cake,Vanilla Bean,0.5,1,Happy Anniversary Mom & Dad,500.0,0.0,250.0,250.0,0.0,Paid,2026-11-04,2026-11-06,15:00,Completed,Less sugar requested
+B026,C001,Rahul Sharma,9876543210,Cupcake Set,Choco Fudge,2.0,1,Best Wishes on Your Promotion,650.0,100.0,1400.0,1400.0,0.0,Paid,2026-11-05,2026-11-07,16:00,Completed,
+B027,C002,Priya Patel,9823456781,Tea Cake,Coffee Hazelnut,1.5,1,Happy Birthday Little Princess,750.0,150.0,1275.0,1275.0,0.0,Paid,2026-11-06,2026-11-08,17:00,Completed,
+B028,C003,Amit Verma,9845123456,Wedding Cake,Red Velvet,1.0,1,Congratulations on Graduation,700.0,200.0,900.0,900.0,0.0,Paid,2026-11-07,2026-11-09,18:00,Completed,Eggless preparation requested
+B029,C004,Sneha Reddy,9988776655,Designer Fondant Cake,Vanilla Bean,2.5,1,Sweetest Anniversary Ever,500.0,250.0,1500.0,0.0,1500.0,Pending,2026-11-17,2026-11-21,19:00,Cancelled,
+B030,C005,Rajesh Kumar,9712345678,Cupcake Set,Choco Fudge,1.0,1,Happy 1st Birthday Aarav,650.0,0.0,650.0,0.0,650.0,Pending,2026-11-17,2026-11-21,14:00,Cancelled,Less sugar requested
+B031,C006,Ananya Iyer,9890123456,Tea Cake,Coffee Hazelnut,2.0,1,Cheers to 50 Years,750.0,0.0,1500.0,600.0,900.0,Partially Paid,2026-11-18,2026-11-21,15:00,Preparing,
+B032,C007,Vikram Malhotra,9765432109,Wedding Cake,Red Velvet,3.0,1,Warmest Congratulations,700.0,100.0,2200.0,880.0,1320.0,Partially Paid,2026-11-18,2026-11-21,16:00,Preparing,Eggless preparation requested
+B033,C008,Pooja Gupta,9833445566,Designer Fondant Cake,Vanilla Bean,1.5,1,Welcome Home!,500.0,150.0,900.0,900.0,0.0,Paid,2026-11-20,2026-11-22,17:00,Ready for Pickup,
+B034,C009,Rohan Nair,9944556677,Cupcake Set,Choco Fudge,1.0,1,Best Boss Ever,650.0,200.0,850.0,425.0,425.0,Partially Paid,2026-11-20,2026-11-22,18:00,Ready for Pickup,
+B035,C010,Neha Singh,9811223344,Tea Cake,Coffee Hazelnut,0.5,1,,750.0,250.0,625.0,312.5,312.5,Partially Paid,2026-11-20,2026-11-22,19:00,Ready for Pickup,Less sugar requested
+B036,C011,Aditya Joshi,9922334455,Wedding Cake,Red Velvet,2.0,2,Happy 25th Birthday!,700.0,0.0,2800.0,1400.0,1400.0,Partially Paid,2026-11-21,2026-11-23,14:00,Preparing,Eggless preparation requested
+B037,C012,Kavita Rao,9877889900,Designer Fondant Cake,Vanilla Bean,1.5,1,Happy Anniversary Mom & Dad,500.0,0.0,750.0,375.0,375.0,Partially Paid,2026-11-21,2026-11-24,15:00,Pending,
+B038,C013,Suresh Menon,9744332211,Cupcake Set,Choco Fudge,1.0,1,Best Wishes on Your Promotion,650.0,100.0,750.0,375.0,375.0,Partially Paid,2026-11-21,2026-11-25,16:00,Preparing,
+B039,C014,Deepa Sen,9866554433,Tea Cake,Coffee Hazelnut,2.5,1,Happy Birthday Little Princess,750.0,150.0,2025.0,1012.5,1012.5,Partially Paid,2026-11-21,2026-11-23,17:00,Pending,
+B040,C015,Karthik Venkatesh,9955443322,Wedding Cake,Red Velvet,1.0,1,Congratulations on Graduation,700.0,200.0,900.0,450.0,450.0,Partially Paid,2026-11-21,2026-11-24,18:00,Preparing,Eggless preparation requested
+B041,C016,Meera Mukherjee,9812345670,Designer Fondant Cake,Vanilla Bean,2.0,1,Sweetest Anniversary Ever,500.0,250.0,1250.0,375.0,875.0,Partially Paid,2026-11-22,2026-11-25,19:00,Pending,
+B042,C017,Sandeep Bansal,9723456789,Cupcake Set,Choco Fudge,3.0,1,Happy 1st Birthday Aarav,650.0,0.0,1950.0,0.0,1950.0,Pending,2026-11-22,2026-11-26,14:00,Pending,
+B043,C018,Ritu Aggarwal,9834567890,Tea Cake,Coffee Hazelnut,1.5,1,Cheers to 50 Years,750.0,0.0,1125.0,337.5,787.5,Partially Paid,2026-11-22,2026-11-27,15:00,Pending,
+B044,C019,Gaurav Kapoor,9945678901,Wedding Cake,Red Velvet,1.0,1,Warmest Congratulations,700.0,100.0,800.0,240.0,560.0,Partially Paid,2026-11-22,2026-11-28,16:00,Pending,Eggless preparation requested
+B045,C020,Shweta Deshmukh,9756789012,Designer Fondant Cake,Vanilla Bean,0.5,1,Welcome Home!,500.0,150.0,400.0,0.0,400.0,Pending,2026-11-22,2026-11-29,17:00,Pending,Less sugar requested
+B046,C021,Arjun Mehta,9867890123,Cupcake Set,Choco Fudge,2.0,1,Best Boss Ever,650.0,200.0,1500.0,450.0,1050.0,Partially Paid,2026-11-22,2026-11-30,18:00,Pending,
+B047,C022,Divya Choudhary,9978901234,Tea Cake,Coffee Hazelnut,1.5,1,,750.0,250.0,1375.0,412.5,962.5,Partially Paid,2026-11-22,2026-12-01,19:00,Pending,
+B048,C023,Naveen Pillai,9789012345,Wedding Cake,Red Velvet,1.0,2,Happy 25th Birthday!,700.0,0.0,1400.0,0.0,1400.0,Pending,2026-11-22,2026-12-02,14:00,Pending,Eggless preparation requested
+B049,C024,Tanvi Saxena,9890123457,Designer Fondant Cake,Vanilla Bean,2.5,1,Happy Anniversary Mom & Dad,500.0,0.0,1250.0,375.0,875.0,Partially Paid,2026-11-22,2026-12-03,15:00,Pending,
+B050,C025,Manish Tiwari,9901234568,Cupcake Set,Choco Fudge,1.0,1,Best Wishes on Your Promotion,650.0,100.0,750.0,225.0,525.0,Partially Paid,2026-11-22,2026-12-04,16:00,Pending,Less sugar requested

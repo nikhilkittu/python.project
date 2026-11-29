@@ -1,0 +1,28 @@
+============================================================
+        SWEET DELIGHTS BAKERY & CAKE STUDIO
+             BUSINESS SUMMARY REPORT
+               Generated: 2026-11-22 19:55:12
+============================================================
+Total Orders Registered   : 50
+Completed Orders          : 28
+Active In-Progress Orders : 20
+Cancelled Orders          : 2
+------------------------------------------------------------
+Total Order Value / Sales : ₹60,100.00
+Total Advance Collected   : ₹44,145.00
+Total Pending Payments    : ₹15,955.00
+Average Order Value (AOV) : ₹1,252.08
+------------------------------------------------------------
+Order Status Distribution:
+  - Completed           : 28 orders
+  - Cancelled           : 2 orders
+  - Preparing           : 5 orders
+  - Ready for Pickup    : 3 orders
+  - Pending             : 12 orders
+------------------------------------------------------------
+Top 5 Customer Favorite Cake Flavours:
+  * Vanilla Bean          : 12 orders
+  * Choco Fudge           : 12 orders
+  * Coffee Hazelnut       : 12 orders
+  * Red Velvet            : 12 orders
+============================================================
